@@ -20,11 +20,7 @@ print("8 in tuple:", 8 in x)
 
 ## Output
 
-
-```text
-'n' in tuple: True
-8 in tuple: False
-```
+![Output](./outputs/tuple_element_existence.png)
 
 ## Result
 

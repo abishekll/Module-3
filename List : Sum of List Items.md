@@ -19,11 +19,7 @@ print("Sum of list items:", total)
 
 ## Output
 
-
-```text
-List: [10, 20, 30, 40, 50]
-Sum of list items: 150
-```
+![Output](./outputs/sum_of_list.png)
 
 ## Result
 

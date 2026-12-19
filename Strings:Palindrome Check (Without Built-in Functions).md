@@ -25,10 +25,7 @@ else:
 
 ## Output
 
-
-```text
-"google" is not a palindrome
-```
+![Output](./outputs/palindrome_string.png)
 
 ## Result
 

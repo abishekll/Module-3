@@ -32,12 +32,7 @@ print("Modified string:", result)
 
 ## Output
 
-
-```text
-Enter a string: Python
-Enter the index to remove: 2
-Modified string: Pyhon
-```
+![Output](./outputs/remove_nth_index.png)
 
 ## Result
 

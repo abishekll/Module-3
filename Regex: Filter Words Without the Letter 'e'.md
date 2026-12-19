@@ -30,10 +30,7 @@ print("Filtered list:", l1)
 
 ## Output
 
-
-```text
-Filtered list: ['goal', 'sit']
-```
+![Output](./outputs/regex_filter_e.png)
 
 ## Result
 
